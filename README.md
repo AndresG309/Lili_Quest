@@ -226,7 +226,7 @@ LiliQuest/
 
 > 📌 **Repositorio GitHub del proyecto:**
 >
-> `https://github.com/kaki309/Lili_Quest`
+> `https://github.com/AndresG309/Lili_Quest`
 
 
 
